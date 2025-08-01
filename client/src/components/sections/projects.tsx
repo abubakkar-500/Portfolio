@@ -55,15 +55,18 @@ const projects = [
 
 export default function Projects() {
   return (
-    <section id="projects" className="py-20 bg-gradient-to-br from-gray-50 via-white to-gray-100 relative overflow-hidden">
+    <section id="projects" className="py-20 bg-gradient-to-br from-gray-900 via-black to-gray-800 relative overflow-hidden">
       {/* Background Pattern */}
-      <div className="absolute inset-0 bg-pattern opacity-50"></div>
+      <div className="absolute inset-0 opacity-10">
+        <div className="floating-element absolute top-40 left-40 w-36 h-36 bg-gradient-to-r from-cyan-500 to-blue-500 rounded-full blur-2xl"></div>
+        <div className="floating-element absolute bottom-40 right-40 w-28 h-28 bg-gradient-to-r from-pink-500 to-purple-500 rounded-full blur-2xl" style={{ animationDelay: "-3s" }}></div>
+      </div>
       
       <div className="container mx-auto px-6 relative z-10">
         <div className="text-center mb-16 fade-in-up">
-          <h2 className="text-4xl md:text-5xl font-poppins font-bold text-navy-900 mb-4">My Projects</h2>
-          <div className="w-24 h-1 bg-navy-500 mx-auto mb-6"></div>
-          <p className="text-gray-600 text-lg max-w-2xl mx-auto">
+          <h2 className="text-4xl md:text-5xl font-poppins font-bold bg-gradient-to-r from-blue-400 via-purple-400 to-pink-400 bg-clip-text text-transparent mb-4">My Projects</h2>
+          <div className="w-24 h-1 bg-gradient-to-r from-blue-500 to-purple-500 mx-auto mb-6"></div>
+          <p className="text-gray-300 text-lg max-w-2xl mx-auto">
             Here are some of the projects I've worked on, showcasing my skills in frontend development and problem-solving
           </p>
         </div>
@@ -72,7 +75,7 @@ export default function Projects() {
           {projects.map((project, index) => (
             <div 
               key={index} 
-              className={`card-hover bg-white rounded-2xl shadow-lg overflow-hidden border border-gray-100 slide-in-${index % 2 === 0 ? 'left' : 'right'}`}
+              className={`card-hover bg-gray-900/80 backdrop-blur-sm rounded-2xl shadow-lg overflow-hidden border border-gray-700/50 slide-in-${index % 2 === 0 ? 'left' : 'right'}`}
               style={{ animationDelay: `${index * 0.1}s` }}
             >
               <div className="relative overflow-hidden group">
@@ -103,20 +106,20 @@ export default function Projects() {
               
               <div className="p-6">
                 <div className="flex items-center justify-between mb-3">
-                  <h3 className="text-xl font-poppins font-semibold text-navy-900">{project.title}</h3>
-                  <div className="flex items-center text-gray-500 text-sm">
+                  <h3 className="text-xl font-poppins font-semibold text-white">{project.title}</h3>
+                  <div className="flex items-center text-gray-400 text-sm">
                     <Calendar className="w-4 h-4 mr-1" />
                     {project.date}
                   </div>
                 </div>
                 
-                <p className="text-gray-600 mb-4 leading-relaxed">{project.description}</p>
+                <p className="text-gray-300 mb-4 leading-relaxed">{project.description}</p>
                 
                 <div className="flex flex-wrap gap-2 mb-4">
                   {project.technologies.map((tech, techIndex) => (
                     <span 
                       key={techIndex}
-                      className="px-3 py-1 bg-navy-100 text-navy-700 rounded-full text-sm font-medium"
+                      className="px-3 py-1 bg-gray-800/50 text-blue-300 rounded-full text-sm font-medium border border-gray-600/50"
                     >
                       {tech}
                     </span>
@@ -126,14 +129,14 @@ export default function Projects() {
                 <div className="flex space-x-4">
                   <a 
                     href={project.liveDemo}
-                    className="flex items-center space-x-2 text-navy-600 hover:text-navy-800 transition-colors font-medium"
+                    className="flex items-center space-x-2 text-blue-400 hover:text-blue-300 transition-colors font-medium"
                   >
                     <ExternalLink className="w-4 h-4" />
                     <span>Live Demo</span>
                   </a>
                   <a 
                     href={project.github}
-                    className="flex items-center space-x-2 text-gray-600 hover:text-gray-800 transition-colors font-medium"
+                    className="flex items-center space-x-2 text-gray-400 hover:text-gray-300 transition-colors font-medium"
                   >
                     <Github className="w-4 h-4" />
                     <span>View Code</span>
