@@ -13,7 +13,7 @@ export default function Footer() {
           <h3 className="text-2xl font-poppins font-bold mb-4">Alex Johnson</h3>
           <p className="text-blue-200 mb-6">Frontend Developer & UI/UX Enthusiast</p>
           
-          <div className="flex justify-center space-x-6 mb-8">
+          <div className="flex justify-center flex-wrap gap-4 md:gap-6 mb-8">
             <button 
               onClick={() => handleNavClick("#home")}
               className="hover:text-blue-300 transition-colors"
@@ -33,10 +33,22 @@ export default function Footer() {
               Skills
             </button>
             <button 
-              onClick={() => handleNavClick("#hobbies")}
+              onClick={() => handleNavClick("#projects")}
               className="hover:text-blue-300 transition-colors"
             >
-              Hobbies
+              Projects
+            </button>
+            <button 
+              onClick={() => handleNavClick("#experience")}
+              className="hover:text-blue-300 transition-colors"
+            >
+              Experience
+            </button>
+            <button 
+              onClick={() => handleNavClick("#certifications")}
+              className="hover:text-blue-300 transition-colors"
+            >
+              Certificates
             </button>
             <button 
               onClick={() => handleNavClick("#contact")}

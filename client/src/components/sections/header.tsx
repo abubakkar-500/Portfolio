@@ -37,7 +37,7 @@ export default function Header() {
           </div>
           
           {/* Desktop Navigation */}
-          <div className="hidden md:flex space-x-8">
+          <div className="hidden lg:flex space-x-6">
             <button 
               onClick={() => handleNavClick("#home")}
               className="text-gray-700 hover:text-navy-700 transition-colors font-medium"
@@ -57,10 +57,22 @@ export default function Header() {
               Skills
             </button>
             <button 
-              onClick={() => handleNavClick("#hobbies")}
+              onClick={() => handleNavClick("#projects")}
               className="text-gray-700 hover:text-navy-700 transition-colors font-medium"
             >
-              Hobbies
+              Projects
+            </button>
+            <button 
+              onClick={() => handleNavClick("#experience")}
+              className="text-gray-700 hover:text-navy-700 transition-colors font-medium"
+            >
+              Experience
+            </button>
+            <button 
+              onClick={() => handleNavClick("#certifications")}
+              className="text-gray-700 hover:text-navy-700 transition-colors font-medium"
+            >
+              Certificates
             </button>
             <button 
               onClick={() => handleNavClick("#contact")}
@@ -72,7 +84,7 @@ export default function Header() {
 
           {/* Mobile Menu Button */}
           <button 
-            className="md:hidden text-navy-900"
+            className="lg:hidden text-navy-900"
             onClick={toggleMobileMenu}
           >
             {isMobileMenuOpen ? <X className="w-6 h-6" /> : <Menu className="w-6 h-6" />}
@@ -80,7 +92,7 @@ export default function Header() {
         </div>
 
         {/* Mobile Navigation */}
-        <div className={`md:hidden transition-all duration-300 overflow-hidden ${
+        <div className={`lg:hidden transition-all duration-300 overflow-hidden ${
           isMobileMenuOpen ? "max-h-96 opacity-100" : "max-h-0 opacity-0"
         }`}>
           <div className="py-4 space-y-4">
@@ -103,10 +115,22 @@ export default function Header() {
               Skills
             </button>
             <button 
-              onClick={() => handleNavClick("#hobbies")}
+              onClick={() => handleNavClick("#projects")}
               className="block w-full text-left text-gray-700 hover:text-navy-700 transition-colors font-medium py-2"
             >
-              Hobbies
+              Projects
+            </button>
+            <button 
+              onClick={() => handleNavClick("#experience")}
+              className="block w-full text-left text-gray-700 hover:text-navy-700 transition-colors font-medium py-2"
+            >
+              Experience
+            </button>
+            <button 
+              onClick={() => handleNavClick("#certifications")}
+              className="block w-full text-left text-gray-700 hover:text-navy-700 transition-colors font-medium py-2"
+            >
+              Certificates
             </button>
             <button 
               onClick={() => handleNavClick("#contact")}
