@@ -1,0 +1,86 @@
+Project Title: Personal Portfolio – Basic Static Website 
+Cohort: Frontend Development Summer Internship 2025 
+ 
+Objective: 
+Learn to create a simple, clean, and responsive personal portfolio using HTML, CSS, and basic 
+JavaScript. This task helps you understand how web pages are structured, styled, and made 
+interactive. 
+ 
+Project Description: 
+You will build a single-page portfolio website that introduces yourself. The website should 
+include a profile section, list of skills, your hobbies, and a contact form. This is a frontend-only 
+project — no backend is required. 
+ 
+Sections to Create: 
+Each section should be built using basic HTML structure and styled using CSS. Try to use 
+semantic tags where possible (<header>, <section>, <footer>, etc.). 
+ 
+1. Header Section 
+• Website title or your name 
+• Navigation menu with links: Home, About, Skills, Contact 
+• Use a horizontal layout (flexbox or float) 
+ 
+Internship_Pakistan_Summer_2025_Internship 
+ 
+internshippakistan.carrer@gmail.com 
+ 
+2. About Me Section 
+• Add your picture (or placeholder image) 
+• Write a short paragraph introducing yourself 
+• Use a two-column layout (image on left, text on right) 
+ 
+3. Skills Section 
+• List at least 5 skills (e.g., HTML, CSS, JavaScript, Canva, Git) 
+• Display them in a grid layout using cards or boxes 
+• Bonus: Use hover effect on skill cards 
+ 
+4. Hobbies Section 
+• List 3–5 hobbies with icons or emojis 
+• Layout: horizontal scroll or simple list 
+ 
+5. Contact Form Section 
+• Add input fields: 
+o Name 
+o Email 
+o Message 
+• Add a Submit button 
+Internship_Pakistan_Summer_2025_Internship 
+ 
+internshippakistan.carrer@gmail.com 
+• On click, show a popup or alert using JavaScript: 
+“Thank you for your message, [Name]!” 
+ 
+Design Requirements: 
+• Use clean layout with spacing and alignment 
+• Color scheme: Navy Blue, White, Light Gray (or soft theme) 
+• Use Flexbox/Grid for layout 
+• Responsive design (should work on both desktop and mobile) 
+• Fonts: Use Google Fonts like Poppins, Roboto, or Inter 
+ 
+Bonus (Optional): 
+• Add smooth scrolling effect for navigation links 
+• Add a scroll-to-top button using JavaScript 
+• Add icons from Font Awesome 
+ 
+Deliverables: 
+• A folder containing: 
+o index.html 
+o style.css 
+o script.js 
+o Images folder (if used) 
+• A screenshot of your webpage 
+• Upload via the Google Form shared on 6th Aug 
+Internship_Pakistan_Summer_2025_Internship 
+ 
+internshippakistan.carrer@gmail.com 
+ 
+Tools to Use: 
+• Code Editor: VS Code (recommended) 
+• Languages: HTML, CSS, JavaScript (No frameworks) 
+• Optional Tools: Google Fonts, Font Awesome, Unsplash for images 
+ 
+Deadline: 
+Submit before Wednesday, 6th Aug 2025 
+Live review and feedback session will be held on Thursday, 7th Aug. 
+Thanks
+read the abpve text  make this and guide me step by step and  expalin this process that how can do you this
