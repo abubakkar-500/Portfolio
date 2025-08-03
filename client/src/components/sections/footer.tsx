@@ -10,8 +10,8 @@ export default function Footer() {
     <footer className="bg-navy-900 text-white py-12">
       <div className="container mx-auto px-6">
         <div className="text-center">
-          <h3 className="text-2xl font-poppins font-bold mb-4">Alex Johnson</h3>
-          <p className="text-blue-200 mb-6">Frontend Developer & UI/UX Enthusiast</p>
+          <h3 className="text-2xl font-poppins font-bold mb-4">Abu bakkar</h3>
+          <p className="text-blue-200 mb-6">MERN Stack Developer & AWS Enthusiast</p>
           
           <div className="flex justify-center flex-wrap gap-4 md:gap-6 mb-8">
             <button 
@@ -60,7 +60,7 @@ export default function Footer() {
 
           <div className="border-t border-navy-700 pt-6">
             <p className="text-blue-200">
-              © 2024 Alex Johnson. Made with ❤️ and lots of ☕
+              © 2025 Abu bakkar. Made with ❤️ and lots of ☕
             </p>
           </div>
         </div>

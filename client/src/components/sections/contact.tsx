@@ -110,7 +110,7 @@ export default function Contact() {
                 </div>
                 <div>
                   <h4 className="font-semibold text-white">Email</h4>
-                  <p className="text-gray-300">alex.johnson@example.com</p>
+                  <p className="text-gray-300">abubakkarkhan50154@gmail.com</p>
                 </div>
               </div>
 
@@ -120,7 +120,7 @@ export default function Contact() {
                 </div>
                 <div>
                   <h4 className="font-semibold text-white">Phone</h4>
-                  <p className="text-gray-300">+1 (555) 123-4567</p>
+                  <p className="text-gray-300">+923160941060</p>
                 </div>
               </div>
 
@@ -130,7 +130,7 @@ export default function Contact() {
                 </div>
                 <div>
                   <h4 className="font-semibold text-white">Location</h4>
-                  <p className="text-gray-300">San Francisco, CA</p>
+                  <p className="text-gray-300">Swabi,kpk</p>
                 </div>
               </div>
             </div>
@@ -139,10 +139,10 @@ export default function Contact() {
             <div className="pt-8">
               <h4 className="font-semibold text-white mb-4">Follow Me</h4>
               <div className="flex space-x-4">
-                <a href="#" className="w-12 h-12 bg-gradient-to-r from-blue-600 to-blue-700 rounded-full flex items-center justify-center text-white hover:shadow-lg hover:shadow-blue-500/50 transition-all duration-300 transform hover:scale-110">
+                <a href="https://www.linkedin.com/in/abubakkar-khan/" className="w-12 h-12 bg-gradient-to-r from-blue-600 to-blue-700 rounded-full flex items-center justify-center text-white hover:shadow-lg hover:shadow-blue-500/50 transition-all duration-300 transform hover:scale-110">
                   <Linkedin className="w-5 h-5" />
                 </a>
-                <a href="#" className="w-12 h-12 bg-gradient-to-r from-gray-700 to-gray-800 rounded-full flex items-center justify-center text-white hover:shadow-lg hover:shadow-gray-500/50 transition-all duration-300 transform hover:scale-110">
+                <a href="https://github.com/abubakkar-500" className="w-12 h-12 bg-gradient-to-r from-gray-700 to-gray-800 rounded-full flex items-center justify-center text-white hover:shadow-lg hover:shadow-gray-500/50 transition-all duration-300 transform hover:scale-110">
                   <Github className="w-5 h-5" />
                 </a>
                 <a href="#" className="w-12 h-12 bg-gradient-to-r from-blue-400 to-blue-500 rounded-full flex items-center justify-center text-white hover:shadow-lg hover:shadow-blue-400/50 transition-all duration-300 transform hover:scale-110">

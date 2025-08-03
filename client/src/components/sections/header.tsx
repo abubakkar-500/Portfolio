@@ -27,54 +27,53 @@ export default function Header() {
   };
 
   return (
-    <header className={`fixed top-0 w-full z-50 transition-all duration-300 ${
-      isScrolled ? "bg-white/90 backdrop-blur-md shadow-sm" : "bg-white/90 backdrop-blur-md"
-    }`}>
+    <header className={`fixed top-0 w-full z-50 transition-all duration-300 ${isScrolled ? "bg-gray-50/90 backdrop-blur-md shadow-sm" : "bg-gray-50/80 backdrop-blur-md"
+      }`}>
       <nav className="container mx-auto px-6 py-4">
         <div className="flex items-center justify-between">
           <div className="text-2xl font-poppins font-bold text-navy-900">
-            Alex Johnson
+            Abu bakkar
           </div>
-          
+
           {/* Desktop Navigation */}
           <div className="hidden lg:flex space-x-6">
-            <button 
+            <button
               onClick={() => handleNavClick("#home")}
               className="text-gray-700 hover:text-navy-700 transition-colors font-medium"
             >
               Home
             </button>
-            <button 
+            <button
               onClick={() => handleNavClick("#about")}
               className="text-gray-700 hover:text-navy-700 transition-colors font-medium"
             >
               About
             </button>
-            <button 
+            <button
               onClick={() => handleNavClick("#skills")}
               className="text-gray-700 hover:text-navy-700 transition-colors font-medium"
             >
               Skills
             </button>
-            <button 
+            <button
               onClick={() => handleNavClick("#projects")}
               className="text-gray-700 hover:text-navy-700 transition-colors font-medium"
             >
               Projects
             </button>
-            <button 
+            <button
               onClick={() => handleNavClick("#experience")}
               className="text-gray-700 hover:text-navy-700 transition-colors font-medium"
             >
               Experience
             </button>
-            <button 
+            <button
               onClick={() => handleNavClick("#certifications")}
               className="text-gray-700 hover:text-navy-700 transition-colors font-medium"
             >
               Certificates
             </button>
-            <button 
+            <button
               onClick={() => handleNavClick("#contact")}
               className="text-gray-700 hover:text-navy-700 transition-colors font-medium"
             >
@@ -83,7 +82,7 @@ export default function Header() {
           </div>
 
           {/* Mobile Menu Button */}
-          <button 
+          <button
             className="lg:hidden text-navy-900"
             onClick={toggleMobileMenu}
           >
@@ -92,47 +91,46 @@ export default function Header() {
         </div>
 
         {/* Mobile Navigation */}
-        <div className={`lg:hidden transition-all duration-300 overflow-hidden ${
-          isMobileMenuOpen ? "max-h-96 opacity-100" : "max-h-0 opacity-0"
-        }`}>
+        <div className={`lg:hidden transition-all duration-300 overflow-hidden ${isMobileMenuOpen ? "max-h-96 opacity-100" : "max-h-0 opacity-0"
+          }`}>
           <div className="py-4 space-y-4">
-            <button 
+            <button
               onClick={() => handleNavClick("#home")}
               className="block w-full text-left text-gray-700 hover:text-navy-700 transition-colors font-medium py-2"
             >
               Home
             </button>
-            <button 
+            <button
               onClick={() => handleNavClick("#about")}
               className="block w-full text-left text-gray-700 hover:text-navy-700 transition-colors font-medium py-2"
             >
               About
             </button>
-            <button 
+            <button
               onClick={() => handleNavClick("#skills")}
               className="block w-full text-left text-gray-700 hover:text-navy-700 transition-colors font-medium py-2"
             >
               Skills
             </button>
-            <button 
+            <button
               onClick={() => handleNavClick("#projects")}
               className="block w-full text-left text-gray-700 hover:text-navy-700 transition-colors font-medium py-2"
             >
               Projects
             </button>
-            <button 
+            <button
               onClick={() => handleNavClick("#experience")}
               className="block w-full text-left text-gray-700 hover:text-navy-700 transition-colors font-medium py-2"
             >
               Experience
             </button>
-            <button 
+            <button
               onClick={() => handleNavClick("#certifications")}
               className="block w-full text-left text-gray-700 hover:text-navy-700 transition-colors font-medium py-2"
             >
               Certificates
             </button>
-            <button 
+            <button
               onClick={() => handleNavClick("#contact")}
               className="block w-full text-left text-gray-700 hover:text-navy-700 transition-colors font-medium py-2"
             >

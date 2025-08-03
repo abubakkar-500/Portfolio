@@ -1,8 +1,8 @@
 const hobbies = [
   {
-    name: "Photography",
-    icon: "📸",
-    description: "Capturing moments and exploring perspectives through my lens",
+    name: "Gym",
+    icon: "💪",
+    description: "I enjoy pushing limits through disciplined gym routines.",
     gradient: "from-blue-50 to-indigo-50",
     iconBg: "bg-blue-500"
   },
@@ -28,27 +28,31 @@ const hobbies = [
     iconBg: "bg-orange-500"
   }
 ];
-
 export default function Hobbies() {
   return (
-    <section id="hobbies" className="py-20 bg-white">
+    <section id="hobbies" className="py-20 bg-gradient-to-br from-gray-900 via-gray-800 to-gray-900">
       <div className="container mx-auto px-6">
         <div className="text-center mb-16">
-          <h2 className="text-4xl md:text-5xl font-poppins font-bold text-navy-900 mb-4">My Hobbies</h2>
-          <div className="w-24 h-1 bg-navy-500 mx-auto mb-6"></div>
-          <p className="text-gray-600 text-lg max-w-2xl mx-auto">
+          <h2 className="text-4xl md:text-5xl font-poppins font-bold text-white mb-4">My Hobbies</h2>
+          <div className="w-24 h-1 bg-teal-400 mx-auto mb-6"></div>
+          <p className="text-gray-300 text-lg max-w-2xl mx-auto">
             When I'm not coding, these are the things that inspire and energize me
           </p>
         </div>
 
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8 max-w-6xl mx-auto">
           {hobbies.map((hobby, index) => (
-            <div key={index} className={`text-center card-hover p-6 rounded-xl bg-gradient-to-br ${hobby.gradient}`}>
-              <div className={`w-20 h-20 ${hobby.iconBg} rounded-full flex items-center justify-center mx-auto mb-4 text-white shadow-lg`}>
+            <div
+              key={index}
+              className="text-center card-hover p-6 rounded-xl bg-gray-800/60 border border-gray-700 backdrop-blur-sm shadow-md hover:bg-gray-700/60 transition-all duration-300"
+            >
+              <div
+                className={`w-20 h-20 ${hobby.iconBg} rounded-full flex items-center justify-center mx-auto mb-4 text-white shadow-lg`}
+              >
                 <span className="text-3xl">{hobby.icon}</span>
               </div>
-              <h3 className="text-xl font-poppins font-semibold text-navy-900 mb-2">{hobby.name}</h3>
-              <p className="text-gray-600">{hobby.description}</p>
+              <h3 className="text-xl font-poppins font-semibold text-white mb-2">{hobby.name}</h3>
+              <p className="text-gray-400">{hobby.description}</p>
             </div>
           ))}
         </div>
@@ -56,3 +60,4 @@ export default function Hobbies() {
     </section>
   );
 }
+

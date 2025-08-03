@@ -1,0 +1,608 @@
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Your Name - Portfolio</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        'poppins': ['Poppins', 'sans-serif'],
+                        'inter': ['Inter', 'sans-serif'],
+                    },
+                    colors: {
+                        navy: {
+                            50: '#eff6ff',
+                            500: '#3b82f6',
+                            700: '#1d4ed8',
+                            900: '#1e3a8a',
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        html {
+            scroll-behavior: smooth;
+        }
+        .gradient-bg {
+            background: linear-gradient(135deg, #1e3a8a 0%, #3b82f6 100%);
+        }
+        .card-hover {
+            transition: all 0.3s ease;
+        }
+        .card-hover:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 20px 40px rgba(0,0,0,0.1);
+        }
+        .skill-card {
+            transition: all 0.3s ease;
+            background: linear-gradient(145deg, #ffffff, #f1f5f9);
+        }
+        .skill-card:hover {
+            transform: translateY(-8px) scale(1.02);
+            box-shadow: 0 25px 50px rgba(59, 130, 246, 0.15);
+            background: linear-gradient(145deg, #f8fafc, #e2e8f0);
+        }
+        .floating-element {
+            animation: float 6s ease-in-out infinite;
+        }
+        @keyframes float {
+            0%, 100% { transform: translateY(0px); }
+            50% { transform: translateY(-20px); }
+        }
+        .mobile-menu {
+            transform: translateX(100%);
+            transition: transform 0.3s ease-in-out;
+        }
+        .mobile-menu.active {
+            transform: translateX(0);
+        }
+    </style>
+</head>
+<body class="font-inter bg-gray-50">
+    <!-- @COMPONENT: Header [Navigation with mobile responsive menu] -->
+    <header class="fixed top-0 w-full bg-white/90 backdrop-blur-md z-50 shadow-sm">
+        <nav class="container mx-auto px-6 py-4">
+            <div class="flex items-center justify-between">
+                <div class="text-2xl font-poppins font-bold text-navy-900">
+                    <span data-bind="user.name">Your Name</span>
+                </div>
+                
+                <!-- Desktop Navigation -->
+                <div class="hidden md:flex space-x-8">
+                    <a href="#home" class="text-gray-700 hover:text-navy-700 transition-colors font-medium">Home</a>
+                    <a href="#about" class="text-gray-700 hover:text-navy-700 transition-colors font-medium">About</a>
+                    <a href="#skills" class="text-gray-700 hover:text-navy-700 transition-colors font-medium">Skills</a>
+                    <a href="#hobbies" class="text-gray-700 hover:text-navy-700 transition-colors font-medium">Hobbies</a>
+                    <a href="#contact" class="text-gray-700 hover:text-navy-700 transition-colors font-medium">Contact</a>
+                </div>
+
+                <!-- Mobile Menu Button -->
+                <button class="md:hidden text-navy-900" id="mobile-menu-btn">
+                    <i class="fas fa-bars text-xl"></i>
+                </button>
+            </div>
+
+            <!-- Mobile Navigation -->
+            <div class="mobile-menu fixed top-0 right-0 h-full w-64 bg-white shadow-xl md:hidden" id="mobile-menu">
+                <div class="p-6">
+                    <button class="absolute top-6 right-6 text-navy-900" id="mobile-menu-close">
+                        <i class="fas fa-times text-xl"></i>
+                    </button>
+                    <div class="mt-16 space-y-6">
+                        <a href="#home" class="block text-gray-700 hover:text-navy-700 transition-colors font-medium mobile-nav-link">Home</a>
+                        <a href="#about" class="block text-gray-700 hover:text-navy-700 transition-colors font-medium mobile-nav-link">About</a>
+                        <a href="#skills" class="block text-gray-700 hover:text-navy-700 transition-colors font-medium mobile-nav-link">Skills</a>
+                        <a href="#hobbies" class="block text-gray-700 hover:text-navy-700 transition-colors font-medium mobile-nav-link">Hobbies</a>
+                        <a href="#contact" class="block text-gray-700 hover:text-navy-700 transition-colors font-medium mobile-nav-link">Contact</a>
+                    </div>
+                </div>
+            </div>
+        </nav>
+    </header>
+    <!-- @END_COMPONENT: Header -->
+
+    <!-- @COMPONENT: Hero Section [Main landing area with introduction] -->
+    <section id="home" class="min-h-screen gradient-bg flex items-center justify-center relative overflow-hidden">
+        <div class="absolute inset-0 opacity-10">
+            <div class="floating-element absolute top-20 left-20 w-32 h-32 bg-white rounded-full"></div>
+            <div class="floating-element absolute bottom-20 right-20 w-24 h-24 bg-white rounded-full" style="animation-delay: -2s;"></div>
+            <div class="floating-element absolute top-1/2 left-1/4 w-16 h-16 bg-white rounded-full" style="animation-delay: -4s;"></div>
+        </div>
+        
+        <div class="container mx-auto px-6 text-center text-white relative z-10">
+            <h1 class="text-5xl md:text-7xl font-poppins font-bold mb-6">
+                Hi, I'm <span class="text-blue-200" data-bind="user.firstName">Alex</span>
+            </h1>
+            <p class="text-xl md:text-2xl mb-8 max-w-2xl mx-auto font-light">
+                <span data-mock="true">Frontend Developer & UI/UX Enthusiast</span>
+            </p>
+            <p class="text-lg mb-10 max-w-3xl mx-auto text-blue-100">
+                <span data-mock="true">Passionate about creating beautiful, functional web experiences that make a difference in people's lives.</span>
+            </p>
+            <div class="flex flex-col sm:flex-row gap-4 justify-center">
+                <a href="#about" class="bg-white text-navy-900 px-8 py-3 rounded-full font-semibold hover:bg-blue-50 transition-colors">
+                    Learn More
+                </a>
+                <a href="#contact" class="border-2 border-white text-white px-8 py-3 rounded-full font-semibold hover:bg-white hover:text-navy-900 transition-colors">
+                    Get In Touch
+                </a>
+            </div>
+        </div>
+
+        <!-- Scroll Indicator -->
+        <div class="absolute bottom-8 left-1/2 transform -translate-x-1/2 text-white animate-bounce">
+            <i class="fas fa-chevron-down text-2xl"></i>
+        </div>
+    </section>
+    <!-- @END_COMPONENT: Hero Section -->
+
+    <!-- @COMPONENT: About Section [Profile image and introduction] -->
+    <section id="about" class="py-20 bg-white">
+        <div class="container mx-auto px-6">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl md:text-5xl font-poppins font-bold text-navy-900 mb-4">About Me</h2>
+                <div class="w-24 h-1 bg-navy-500 mx-auto"></div>
+            </div>
+
+            <div class="grid md:grid-cols-2 gap-12 items-center max-w-6xl mx-auto">
+                <div class="text-center md:text-left">
+                    <!-- Professional headshot of a young web developer in business casual attire -->
+                    <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=500&h=500" 
+                         alt="Profile picture" 
+                         class="w-80 h-80 rounded-2xl mx-auto md:mx-0 object-cover shadow-2xl card-hover"
+                         data-mock-image="true" 
+                         data-implementation="Replace with actual profile photo">
+                </div>
+
+                <div class="space-y-6">
+                    <h3 class="text-2xl font-poppins font-semibold text-navy-900 mb-4">
+                        <span data-mock="true">Hello! I'm a passionate web developer</span>
+                    </h3>
+                    <p class="text-gray-600 text-lg leading-relaxed" data-mock="true">
+                        I'm a frontend development intern with a keen eye for design and a passion for creating seamless user experiences. My journey in web development started with curiosity and has evolved into a deep appreciation for clean code and beautiful interfaces.
+                    </p>
+                    <p class="text-gray-600 text-lg leading-relaxed" data-mock="true">
+                        I believe in the power of technology to solve real-world problems and I'm constantly learning new tools and techniques to improve my craft. When I'm not coding, you'll find me exploring design trends, contributing to open-source projects, or planning my next creative venture.
+                    </p>
+                    
+                    <div class="flex flex-wrap gap-4 pt-6">
+                        <div class="flex items-center space-x-2">
+                            <i class="fas fa-map-marker-alt text-navy-500"></i>
+                            <span class="text-gray-600" data-mock="true">San Francisco, CA</span>
+                        </div>
+                        <div class="flex items-center space-x-2">
+                            <i class="fas fa-graduation-cap text-navy-500"></i>
+                            <span class="text-gray-600" data-mock="true">Computer Science Student</span>
+                        </div>
+                        <div class="flex items-center space-x-2">
+                            <i class="fas fa-coffee text-navy-500"></i>
+                            <span class="text-gray-600" data-mock="true">Coffee Enthusiast</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- @END_COMPONENT: About Section -->
+
+    <!-- @COMPONENT: Skills Section [Interactive skill cards with hover effects] -->
+    <section id="skills" class="py-20 bg-gray-50">
+        <div class="container mx-auto px-6">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl md:text-5xl font-poppins font-bold text-navy-900 mb-4">My Skills</h2>
+                <div class="w-24 h-1 bg-navy-500 mx-auto mb-6"></div>
+                <p class="text-gray-600 text-lg max-w-2xl mx-auto" data-mock="true">
+                    Here are the technologies and tools I work with to bring ideas to life
+                </p>
+            </div>
+
+            <!-- @MAP: skills.map(skill => ( -->
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 max-w-6xl mx-auto">
+                <div class="skill-card p-8 rounded-2xl border border-gray-200">
+                    <div class="text-center">
+                        <div class="w-16 h-16 bg-orange-100 rounded-full flex items-center justify-center mx-auto mb-4">
+                            <i class="fab fa-html5 text-orange-500 text-2xl"></i>
+                        </div>
+                        <h3 class="text-xl font-poppins font-semibold text-navy-900 mb-2">HTML5</h3>
+                        <p class="text-gray-600" data-mock="true">Semantic markup and modern HTML standards</p>
+                        <div class="mt-4 bg-gray-200 rounded-full h-2">
+                            <div class="bg-orange-500 h-2 rounded-full" style="width: 90%"></div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="skill-card p-8 rounded-2xl border border-gray-200">
+                    <div class="text-center">
+                        <div class="w-16 h-16 bg-blue-100 rounded-full flex items-center justify-center mx-auto mb-4">
+                            <i class="fab fa-css3-alt text-blue-500 text-2xl"></i>
+                        </div>
+                        <h3 class="text-xl font-poppins font-semibold text-navy-900 mb-2">CSS3</h3>
+                        <p class="text-gray-600" data-mock="true">Modern styling with Flexbox, Grid, and animations</p>
+                        <div class="mt-4 bg-gray-200 rounded-full h-2">
+                            <div class="bg-blue-500 h-2 rounded-full" style="width: 85%"></div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="skill-card p-8 rounded-2xl border border-gray-200">
+                    <div class="text-center">
+                        <div class="w-16 h-16 bg-yellow-100 rounded-full flex items-center justify-center mx-auto mb-4">
+                            <i class="fab fa-js-square text-yellow-500 text-2xl"></i>
+                        </div>
+                        <h3 class="text-xl font-poppins font-semibold text-navy-900 mb-2">JavaScript</h3>
+                        <p class="text-gray-600" data-mock="true">ES6+ features and modern JavaScript development</p>
+                        <div class="mt-4 bg-gray-200 rounded-full h-2">
+                            <div class="bg-yellow-500 h-2 rounded-full" style="width: 80%"></div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="skill-card p-8 rounded-2xl border border-gray-200">
+                    <div class="text-center">
+                        <div class="w-16 h-16 bg-cyan-100 rounded-full flex items-center justify-center mx-auto mb-4">
+                            <i class="fab fa-react text-cyan-500 text-2xl"></i>
+                        </div>
+                        <h3 class="text-xl font-poppins font-semibold text-navy-900 mb-2">React</h3>
+                        <p class="text-gray-600" data-mock="true">Component-based UI development and hooks</p>
+                        <div class="mt-4 bg-gray-200 rounded-full h-2">
+                            <div class="bg-cyan-500 h-2 rounded-full" style="width: 75%"></div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="skill-card p-8 rounded-2xl border border-gray-200">
+                    <div class="text-center">
+                        <div class="w-16 h-16 bg-purple-100 rounded-full flex items-center justify-center mx-auto mb-4">
+                            <i class="fab fa-figma text-purple-500 text-2xl"></i>
+                        </div>
+                        <h3 class="text-xl font-poppins font-semibold text-navy-900 mb-2">Figma</h3>
+                        <p class="text-gray-600" data-mock="true">UI/UX design and prototyping</p>
+                        <div class="mt-4 bg-gray-200 rounded-full h-2">
+                            <div class="bg-purple-500 h-2 rounded-full" style="width: 70%"></div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="skill-card p-8 rounded-2xl border border-gray-200">
+                    <div class="text-center">
+                        <div class="w-16 h-16 bg-gray-800 rounded-full flex items-center justify-center mx-auto mb-4">
+                            <i class="fab fa-git-alt text-white text-2xl"></i>
+                        </div>
+                        <h3 class="text-xl font-poppins font-semibold text-navy-900 mb-2">Git</h3>
+                        <p class="text-gray-600" data-mock="true">Version control and collaborative development</p>
+                        <div class="mt-4 bg-gray-200 rounded-full h-2">
+                            <div class="bg-gray-800 h-2 rounded-full" style="width: 85%"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <!-- @END_MAP )) -->
+        </div>
+    </section>
+    <!-- @END_COMPONENT: Skills Section -->
+
+    <!-- @COMPONENT: Hobbies Section [Interests and personal activities] -->
+    <section id="hobbies" class="py-20 bg-white">
+        <div class="container mx-auto px-6">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl md:text-5xl font-poppins font-bold text-navy-900 mb-4">My Hobbies</h2>
+                <div class="w-24 h-1 bg-navy-500 mx-auto mb-6"></div>
+                <p class="text-gray-600 text-lg max-w-2xl mx-auto" data-mock="true">
+                    When I'm not coding, these are the things that inspire and energize me
+                </p>
+            </div>
+
+            <!-- @MAP: hobbies.map(hobby => ( -->
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8 max-w-6xl mx-auto">
+                <div class="text-center card-hover p-6 rounded-xl bg-gradient-to-br from-blue-50 to-indigo-50">
+                    <div class="w-20 h-20 bg-blue-500 rounded-full flex items-center justify-center mx-auto mb-4 text-white">
+                        <i class="fas fa-camera text-3xl"></i>
+                    </div>
+                    <h3 class="text-xl font-poppins font-semibold text-navy-900 mb-2">Photography</h3>
+                    <p class="text-gray-600" data-mock="true">Capturing moments and exploring perspectives through my lens</p>
+                </div>
+
+                <div class="text-center card-hover p-6 rounded-xl bg-gradient-to-br from-green-50 to-emerald-50">
+                    <div class="w-20 h-20 bg-green-500 rounded-full flex items-center justify-center mx-auto mb-4 text-white">
+                        <i class="fas fa-hiking text-3xl"></i>
+                    </div>
+                    <h3 class="text-xl font-poppins font-semibold text-navy-900 mb-2">Hiking</h3>
+                    <p class="text-gray-600" data-mock="true">Finding peace and inspiration in nature's beauty</p>
+                </div>
+
+                <div class="text-center card-hover p-6 rounded-xl bg-gradient-to-br from-purple-50 to-violet-50">
+                    <div class="w-20 h-20 bg-purple-500 rounded-full flex items-center justify-center mx-auto mb-4 text-white">
+                        <i class="fas fa-book text-3xl"></i>
+                    </div>
+                    <h3 class="text-xl font-poppins font-semibold text-navy-900 mb-2">Reading</h3>
+                    <p class="text-gray-600" data-mock="true">Diving into tech blogs, sci-fi novels, and design books</p>
+                </div>
+
+                <div class="text-center card-hover p-6 rounded-xl bg-gradient-to-br from-orange-50 to-red-50">
+                    <div class="w-20 h-20 bg-orange-500 rounded-full flex items-center justify-center mx-auto mb-4 text-white">
+                        <i class="fas fa-music text-3xl"></i>
+                    </div>
+                    <h3 class="text-xl font-poppins font-semibold text-navy-900 mb-2">Music</h3>
+                    <p class="text-gray-600" data-mock="true">Playing guitar and discovering new artists across genres</p>
+                </div>
+            </div>
+            <!-- @END_MAP )) -->
+        </div>
+    </section>
+    <!-- @END_COMPONENT: Hobbies Section -->
+
+    <!-- @COMPONENT: Contact Section [Contact form with validation] -->
+    <section id="contact" class="py-20 bg-gray-50">
+        <div class="container mx-auto px-6">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl md:text-5xl font-poppins font-bold text-navy-900 mb-4">Get In Touch</h2>
+                <div class="w-24 h-1 bg-navy-500 mx-auto mb-6"></div>
+                <p class="text-gray-600 text-lg max-w-2xl mx-auto" data-mock="true">
+                    I'd love to hear from you! Whether it's a project collaboration or just a friendly hello.
+                </p>
+            </div>
+
+            <div class="max-w-4xl mx-auto grid md:grid-cols-2 gap-12">
+                <!-- Contact Information -->
+                <div class="space-y-8">
+                    <h3 class="text-2xl font-poppins font-semibold text-navy-900 mb-6">Let's Connect</h3>
+                    
+                    <div class="space-y-6">
+                        <div class="flex items-center space-x-4">
+                            <div class="w-12 h-12 bg-navy-500 rounded-full flex items-center justify-center">
+                                <i class="fas fa-envelope text-white"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-semibold text-navy-900">Email</h4>
+                                <p class="text-gray-600" data-mock="true">hello@yourname.com</p>
+                            </div>
+                        </div>
+
+                        <div class="flex items-center space-x-4">
+                            <div class="w-12 h-12 bg-navy-500 rounded-full flex items-center justify-center">
+                                <i class="fas fa-phone text-white"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-semibold text-navy-900">Phone</h4>
+                                <p class="text-gray-600" data-mock="true">+1 (555) 123-4567</p>
+                            </div>
+                        </div>
+
+                        <div class="flex items-center space-x-4">
+                            <div class="w-12 h-12 bg-navy-500 rounded-full flex items-center justify-center">
+                                <i class="fas fa-map-marker-alt text-white"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-semibold text-navy-900">Location</h4>
+                                <p class="text-gray-600" data-mock="true">San Francisco, CA</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Social Links -->
+                    <div class="pt-8">
+                        <h4 class="font-semibold text-navy-900 mb-4">Follow Me</h4>
+                        <div class="flex space-x-4">
+                            <a href="#" class="w-10 h-10 bg-navy-500 rounded-full flex items-center justify-center text-white hover:bg-navy-700 transition-colors">
+                                <i class="fab fa-linkedin"></i>
+                            </a>
+                            <a href="#" class="w-10 h-10 bg-navy-500 rounded-full flex items-center justify-center text-white hover:bg-navy-700 transition-colors">
+                                <i class="fab fa-github"></i>
+                            </a>
+                            <a href="#" class="w-10 h-10 bg-navy-500 rounded-full flex items-center justify-center text-white hover:bg-navy-700 transition-colors">
+                                <i class="fab fa-twitter"></i>
+                            </a>
+                            <a href="#" class="w-10 h-10 bg-navy-500 rounded-full flex items-center justify-center text-white hover:bg-navy-700 transition-colors">
+                                <i class="fab fa-instagram"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Contact Form -->
+                <div class="bg-white p-8 rounded-2xl shadow-lg">
+                    <!-- @STATE: formData:object = {name: '', email: '', message: ''} -->
+                    <!-- @STATE: isSubmitting:boolean = false -->
+                    <!-- @STATE: submitMessage:string = '' -->
+                    <form id="contact-form" data-implementation="Should validate form before submission and show success message">
+                        <div class="space-y-6">
+                            <div>
+                                <label for="name" class="block text-sm font-semibold text-navy-900 mb-2">Your Name</label>
+                                <input type="text" id="name" name="name" required
+                                       class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-navy-500 focus:border-transparent transition-colors"
+                                       placeholder="Enter your full name"
+                                       data-bind="formData.name">
+                            </div>
+
+                            <div>
+                                <label for="email" class="block text-sm font-semibold text-navy-900 mb-2">Email Address</label>
+                                <input type="email" id="email" name="email" required
+                                       class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-navy-500 focus:border-transparent transition-colors"
+                                       placeholder="Enter your email address"
+                                       data-bind="formData.email">
+                            </div>
+
+                            <div>
+                                <label for="message" class="block text-sm font-semibold text-navy-900 mb-2">Message</label>
+                                <textarea id="message" name="message" rows="5" required
+                                          class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-navy-500 focus:border-transparent transition-colors resize-none"
+                                          placeholder="Tell me about your project or just say hello!"
+                                          data-bind="formData.message"></textarea>
+                            </div>
+
+                            <button type="submit" 
+                                    class="w-full bg-navy-500 text-white py-3 px-8 rounded-lg font-semibold hover:bg-navy-700 transition-colors flex items-center justify-center space-x-2"
+                                    data-event="click:handleSubmit">
+                                <span>Send Message</span>
+                                <i class="fas fa-paper-plane"></i>
+                            </button>
+                        </div>
+                    </form>
+
+                    <!-- Success Message -->
+                    <div id="success-message" class="hidden mt-6 p-4 bg-green-100 border border-green-300 rounded-lg">
+                        <div class="flex items-center space-x-2">
+                            <i class="fas fa-check-circle text-green-500"></i>
+                            <span class="text-green-700 font-medium" data-bind="submitMessage">Thank you for your message! I'll get back to you soon.</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- @END_COMPONENT: Contact Section -->
+
+    <!-- @COMPONENT: Footer [Copyright and additional links] -->
+    <footer class="bg-navy-900 text-white py-12">
+        <div class="container mx-auto px-6">
+            <div class="text-center">
+                <h3 class="text-2xl font-poppins font-bold mb-4" data-bind="user.name">Your Name</h3>
+                <p class="text-blue-200 mb-6" data-mock="true">Frontend Developer & UI/UX Enthusiast</p>
+                
+                <div class="flex justify-center space-x-6 mb-8">
+                    <a href="#home" class="hover:text-blue-300 transition-colors">Home</a>
+                    <a href="#about" class="hover:text-blue-300 transition-colors">About</a>
+                    <a href="#skills" class="hover:text-blue-300 transition-colors">Skills</a>
+                    <a href="#hobbies" class="hover:text-blue-300 transition-colors">Hobbies</a>
+                    <a href="#contact" class="hover:text-blue-300 transition-colors">Contact</a>
+                </div>
+
+                <div class="border-t border-navy-700 pt-6">
+                    <p class="text-blue-200" data-mock="true">
+                        © 2024 Your Name. Made with ❤️ and lots of ☕
+                    </p>
+                </div>
+            </div>
+        </div>
+    </footer>
+    <!-- @END_COMPONENT: Footer -->
+
+    <!-- Scroll to Top Button -->
+    <button id="scroll-to-top" class="fixed bottom-8 right-8 w-12 h-12 bg-navy-500 text-white rounded-full shadow-lg hover:bg-navy-700 transition-all duration-300 opacity-0 pointer-events-none">
+        <i class="fas fa-chevron-up"></i>
+    </button>
+
+    <script>
+        (function() {
+            // Mobile Menu Toggle
+            const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+            const mobileMenu = document.getElementById('mobile-menu');
+            const mobileMenuClose = document.getElementById('mobile-menu-close');
+            const mobileNavLinks = document.querySelectorAll('.mobile-nav-link');
+
+            function toggleMobileMenu() {
+                mobileMenu.classList.toggle('active');
+            }
+
+            mobileMenuBtn.addEventListener('click', toggleMobileMenu);
+            mobileMenuClose.addEventListener('click', toggleMobileMenu);
+
+            // Close mobile menu when clicking on a nav link
+            mobileNavLinks.forEach(link => {
+                link.addEventListener('click', toggleMobileMenu);
+            });
+
+            // Scroll to Top Button
+            const scrollToTopBtn = document.getElementById('scroll-to-top');
+            
+            window.addEventListener('scroll', function() {
+                if (window.pageYOffset > 300) {
+                    scrollToTopBtn.style.opacity = '1';
+                    scrollToTopBtn.style.pointerEvents = 'auto';
+                } else {
+                    scrollToTopBtn.style.opacity = '0';
+                    scrollToTopBtn.style.pointerEvents = 'none';
+                }
+            });
+
+            scrollToTopBtn.addEventListener('click', function() {
+                window.scrollTo({
+                    top: 0,
+                    behavior: 'smooth'
+                });
+            });
+
+            // Contact Form Handling
+            const contactForm = document.getElementById('contact-form');
+            const successMessage = document.getElementById('success-message');
+
+            contactForm.addEventListener('submit', function(e) {
+                e.preventDefault();
+                
+                // Get form data
+                const formData = new FormData(contactForm);
+                const name = formData.get('name');
+                const email = formData.get('email');
+                const message = formData.get('message');
+
+                // Simple validation
+                if (!name || !email || !message) {
+                    alert('Please fill in all fields');
+                    return;
+                }
+
+                // TODO: Implement actual form submission logic
+                // This would typically involve sending data to a backend API
+                
+                // Show success message
+                successMessage.classList.remove('hidden');
+                successMessage.querySelector('span').textContent = `Thank you for your message, ${name}! I'll get back to you soon.`;
+                
+                // Reset form
+                contactForm.reset();
+                
+                // Hide success message after 5 seconds
+                setTimeout(() => {
+                    successMessage.classList.add('hidden');
+                }, 5000);
+            });
+
+            // Smooth scrolling for navigation links
+            document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+                anchor.addEventListener('click', function (e) {
+                    e.preventDefault();
+                    const target = document.querySelector(this.getAttribute('href'));
+                    if (target) {
+                        target.scrollIntoView({
+                            behavior: 'smooth',
+                            block: 'start'
+                        });
+                    }
+                });
+            });
+
+            // Add scroll animation to sections
+            const observerOptions = {
+                threshold: 0.1,
+                rootMargin: '0px 0px -50px 0px'
+            };
+
+            const observer = new IntersectionObserver(function(entries) {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        entry.target.style.opacity = '1';
+                        entry.target.style.transform = 'translateY(0)';
+                    }
+                });
+            }, observerOptions);
+
+            // Observe all sections for scroll animations
+            document.querySelectorAll('section').forEach(section => {
+                section.style.opacity = '0';
+                section.style.transform = 'translateY(20px)';
+                section.style.transition = 'opacity 0.6s ease, transform 0.6s ease';
+                observer.observe(section);
+            });
+        })();
+    </script>
+</body>
+</html>

@@ -32,10 +32,10 @@ export default function Hero() {
       <div className="container mx-auto px-6 text-center text-white relative z-10">
         <div className="fade-in-up">
           <h1 className="text-5xl md:text-7xl font-poppins font-bold mb-6">
-            Hi, I'm <span className="text-blue-200">Alex</span>
+            Hi, I'm <span className="text-blue-200">Abu bakkar</span>
           </h1>
           <p className="text-xl md:text-2xl mb-8 max-w-2xl mx-auto font-light">
-            Frontend Developer & UI/UX Enthusiast
+            MERN Stack Developer
           </p>
           <p className="text-lg mb-10 max-w-3xl mx-auto text-blue-100">
             Passionate about creating beautiful, functional web experiences that make a difference in people's lives.
@@ -43,13 +43,13 @@ export default function Hero() {
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
             <button 
               onClick={handleScrollToAbout}
-              className="bg-white text-navy-900 px-8 py-3 rounded-full font-semibold hover:bg-blue-50 transition-all duration-300 transform hover:scale-105 shadow-lg"
+              className="text-navy-900 px-8 py-3 rounded-full font-semibold hover:bg-blue-50 transition-all duration-300 transform hover:scale-105 shadow-lg"
             >
               Learn More
             </button>
             <button 
               onClick={handleScrollToContact}
-              className="border-2 border-white text-white px-8 py-3 rounded-full font-semibold hover:bg-white hover:text-navy-900 transition-all duration-300 transform hover:scale-105 shadow-lg"
+              className="border-2 border-white text-white px-8 py-3 rounded-full font-semibold hover:bg-blue-50 hover:text-navy-900 transition-all duration-300 transform hover:scale-105 shadow-lg"
             >
               Get In Touch
             </button>
