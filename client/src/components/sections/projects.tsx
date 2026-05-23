@@ -7,7 +7,7 @@ const projects = [
       "This app allows users to register, log in, browse books, and leave reviews—powered by a seamless and secure MERN architecture.",
     technologies: ["React", "JavaScript", "Express/Node", "MongoDB"],
     liveDemo: "#",
-    github: "#",
+    github: "https://github.com/abubakkar-500/read-reviews-hub.git",
     video: "/src/public/MERN_STACK_03.mp4", // 👈 local video in public/videos/
     date: "2025",
     gradient: "gradient-bg-1",
